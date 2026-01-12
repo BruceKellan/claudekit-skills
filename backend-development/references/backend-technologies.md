@@ -69,6 +69,29 @@ Core technologies, frameworks, databases, and message queues for modern backend 
 
 **When to Choose:** Maximum performance needed, memory safety critical, low-level control required
 
+### Java
+**Market Position:** Enterprise standard, powers 84% of Fortune 500 companies
+
+**Best For:**
+- Enterprise applications and microservices
+- Financial systems (high reliability, ACID transactions)
+- Large-scale distributed systems
+- Android backend services
+
+**Popular Frameworks:**
+- **Spring Boot** - Industry standard, comprehensive ecosystem, auto-configuration
+- **Quarkus** - Cloud-native, 10x faster startup, Kubernetes-optimized
+- **Micronaut** - Low memory footprint, compile-time DI
+- **Helidon** - Lightweight microservices from Oracle
+
+**Key Ecosystem:**
+- Build: Maven, Gradle
+- ORMs: Hibernate/JPA, jOOQ, MyBatis, MyBatis Plus  
+- Testing: JUnit 5, Mockito, Testcontainers
+- Spring ecosystem: Security, Data, Cloud, Batch
+
+**When to Choose:** Enterprise environment, mature ecosystem needed, team Java expertise, long-term maintenance priority
+
 ## Databases
 
 ### Relational (SQL)
@@ -213,18 +236,30 @@ Core technologies, frameworks, databases, and message queues for modern backend 
 | Django | Moderate | Batteries-included | Full-featured apps |
 | Flask | Moderate | Minimal | Microservices, simple APIs |
 
+### Java Frameworks
+
+| Framework | Startup | Memory | Best For |
+|-----------|---------|--------|----------|
+| Spring Boot | 3-5s | High | Enterprise, monoliths |
+| Quarkus | <1s | Low | Cloud-native, microservices |
+| Micronaut | <1s | Low | Serverless, low-latency |
+
 ## Technology Selection Flowchart
 
 ```
-Start → Need real-time features?
-       → Yes → Node.js + Socket.io
-       → No → Need ML/AI integration?
-              → Yes → Python + FastAPI
-              → No → Need maximum performance?
-                     → Yes → Rust + Axum
-                     → No → Need high concurrency?
-                            → Yes → Go + Gin
-                            → No → Node.js + NestJS (safe default)
+Start → Enterprise environment?
+       → Yes → Java + Spring Boot
+       → No → Need real-time features?
+              → Yes → Node.js + Socket.io
+              → No → Need ML/AI integration?
+                     → Yes → Python + FastAPI
+                     → No → Need maximum performance?
+                            → Yes → Rust + Axum
+                            → No → Need high concurrency?
+                                   → Yes → Go + Gin
+                                   → No → Cloud-native microservices?
+                                          → Yes → Java + Quarkus OR Go
+                                          → No → Node.js + NestJS (safe default)
 
 Database Selection:
 ACID needed? → Yes → PostgreSQL
@@ -250,6 +285,7 @@ Millions msg/sec? → Yes → Kafka
 
 - **NestJS:** https://nestjs.com
 - **FastAPI:** https://fastapi.tiangolo.com
+- **Spring Boot:** https://spring.io/projects/spring-boot
 - **PostgreSQL:** https://www.postgresql.org/docs/
 - **MongoDB:** https://www.mongodb.com/docs/
 - **Redis:** https://redis.io/docs/

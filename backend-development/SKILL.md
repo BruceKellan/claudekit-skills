@@ -23,8 +23,8 @@ Production-ready backend development with modern technologies, best practices, a
 
 ## Technology Selection Guide
 
-**Languages:** Node.js/TypeScript (full-stack), Python (data/ML), Go (concurrency), Rust (performance)
-**Frameworks:** NestJS, FastAPI, Django, Express, Gin
+**Languages:** Node.js/TypeScript (full-stack), Python (data/ML), Go (concurrency), Rust (performance), Java (enterprise)
+**Frameworks:** NestJS, FastAPI, Django, Express, Gin, Spring Boot, Quarkus
 **Databases:** PostgreSQL (ACID), MongoDB (flexible schema), Redis (caching)
 **APIs:** REST (simple), GraphQL (flexible), gRPC (performance)
 
@@ -65,6 +65,8 @@ See: `references/backend-technologies.md` for detailed comparisons
 
 | Need | Choose |
 |------|--------|
+| Enterprise environment | Java + Spring Boot |
+| Cloud-native microservices | Java + Quarkus / Go |
 | Fast development | Node.js + NestJS |
 | Data/ML integration | Python + FastAPI |
 | High concurrency | Go + Gin |
@@ -91,5 +93,6 @@ See: `references/backend-technologies.md` for detailed comparisons
 ## Resources
 
 - OWASP Top 10: https://owasp.org/www-project-top-ten/
+- Spring Boot: https://spring.io/projects/spring-boot
 - OAuth 2.1: https://oauth.net/2.1/
 - OpenTelemetry: https://opentelemetry.io/
