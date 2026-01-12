@@ -86,11 +86,12 @@ Core technologies, frameworks, databases, and message queues for modern backend 
 
 **Key Ecosystem:**
 - Build: Maven, Gradle
-- ORMs: Hibernate/JPA, jOOQ, MyBatis, MyBatis Plus  
+- ORMs: Hibernate/JPA, jOOQ, MyBatis, Mybatis Plus  
 - Testing: JUnit 5, Mockito, Testcontainers
 - Spring ecosystem: Security, Data, Cloud, Batch
+- Architecture: Excellent DDD support (see `backend-ddd-patterns.md`)
 
-**When to Choose:** Enterprise environment, mature ecosystem needed, team Java expertise, long-term maintenance priority
+**When to Choose:** Enterprise environment, mature ecosystem needed, team Java expertise, long-term maintenance priority, complex business domains
 
 ## Databases
 

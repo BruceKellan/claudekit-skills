@@ -43,6 +43,7 @@ See: `references/backend-technologies.md` for detailed comparisons
 **Performance & Architecture:**
 - `backend-performance.md` - Caching, query optimization, load balancing, scaling
 - `backend-architecture.md` - Microservices, event-driven, CQRS, saga patterns
+- `backend-ddd-patterns.md` - Domain-Driven Design for Java/Spring Boot (strategic & tactical patterns)
 
 **Quality & Operations:**
 - `backend-testing.md` - Testing strategies, frameworks, tools, CI/CD testing
